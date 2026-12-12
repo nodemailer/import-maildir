@@ -21,7 +21,7 @@
     "dependencies": {
         "ioredis": "4.14.1",
         "maildir-scan": "2.1.2",
-        "mongodb": "3.4.0",
+        "mongodb": "7.9.0",
         "npmlog": "4.1.2",
         "utf7": "1.0.2",
         "wild-config": "1.4.0",
